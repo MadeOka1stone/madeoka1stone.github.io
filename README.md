@@ -1,54 +1,54 @@
-\# Portfolio Made Oka
+\# MADEOKA1STONE — Personal Portfolio
 
 
 
-Website portofolio pribadi I Made Oka Vivikananda, web developer dan wirausaha dari Bali.
+Website portofolio profesional I Made Oka Vivikananda, S.Kom.,
+
+web developer dan wirausaha dari Sebatu, Bali, Indonesia.
 
 
 
-\## Demo
+\## Live Website
 
 
 
-https://deoka-web-portfolio.deoka-kostara.workers.dev/
+\- Indonesia: https://deoka-web-portfolio.deoka-kostara.workers.dev/
+
+\- English: https://deoka-web-portfolio.deoka-kostara.workers.dev/en/
 
 
 
-\## Isi Portfolio
+\## Featured Projects
 
 
 
-\- Profil dan pengalaman
-
-\- Proyek RuangRupa Furniture
-
-\- Keahlian dan teknologi
-
-\- Sertifikasi
-
-\- Tautan GitHub, LinkedIn, dan Instagram
-
-\- CV yang dapat diunduh
-
-\- Informasi kontak
+\### LPD Desa Adat Sebatu
 
 
 
-\## Teknologi
+Website resmi lembaga perkreditan desa dengan fitur:
 
 
 
-\- HTML
+\- Content Management System (CMS)
 
-\- CSS
+\- Pengelolaan konten dan alur persetujuan
 
-\- JavaScript
+\- Simulasi keuangan
 
-\- Cloudflare Workers
+\- Informasi Virtual Account nasabah
+
+\- Berita dan galeri
+
+\- Tampilan responsif
 
 
 
-\## Proyek Pilihan
+Status: Telah diserahterimakan dan dalam pemeliharaan teknis.
+
+
+
+Website: https://lpdsebatu.or.id/
 
 
 
@@ -56,35 +56,169 @@ https://deoka-web-portfolio.deoka-kostara.workers.dev/
 
 
 
-Website e-commerce furnitur dengan katalog, akun pelanggan, pemesanan, ulasan produk, varian warna, dan pengelolaan stok.
+Website e-commerce furnitur dengan fitur:
 
 
 
-\- Demo: https://ruangrupa.pages.dev/
+\- Katalog, pencarian, dan filter produk
 
-\- Source code: https://github.com/MadeOka1stone/ruangrupa-furniture
+\- Keranjang dan pemesanan
+
+\- Akun pelanggan
+
+\- Ulasan produk
+
+\- Varian warna dan pengelolaan stok
+
+\- Dashboard admin
 
 
 
-\## Deploy
+Status: Aktif dikembangkan sebagai proyek portofolio.
 
 
 
-Website diterbitkan menggunakan Cloudflare Workers.
+Demo: https://ruangrupa.pages.dev/
+
+
+
+Source Code: https://github.com/MadeOka1stone/ruangrupa-furniture
+
+
+
+\## Portfolio Features
+
+
+
+\- Responsive web design
+
+\- Pilihan bahasa Indonesia dan Inggris
+
+\- Case study setiap proyek
+
+\- CV PDF bilingual
+
+\- Regenerasi CV otomatis
+
+\- SEO bilingual dan hreflang
+
+\- XML sitemap dan robots.txt
+
+\- Google Search Console
+
+\- Animasi dan optimasi performa
+
+\- Aksesibilitas keyboard
+
+
+
+\## Tech Stack
+
+
+
+\- HTML5
+
+\- CSS3
+
+\- JavaScript
+
+\- Node.js
+
+\- Cloudflare Workers
+
+\- Wrangler
+
+\- Playwright
+
+\- Git dan GitHub
+
+
+
+\## Performance
+
+
+
+\- Tampilan responsif pada layar 320–1440 px
+
+\- Optimasi gambar WebP
+
+\- Lazy loading
+
+\- Variable fonts
+
+\- LCP di bawah 2 detik berdasarkan pengujian simulasi
+
+
+
+\## Development
 
 
 
 &#x20;   npm install
 
+&#x20;   npm run dev
+
+
+
+Pembuatan ulang CV:
+
+
+
+&#x20;   npm run cv
+
+
+
+Pembuatan ulang halaman SEO bilingual:
+
+
+
+&#x20;   npm run seo
+
+
+
+Deployment:
+
+
+
 &#x20;   npm run deploy
 
 
 
-\## Pembuat
+Proses deployment otomatis memperbarui CV PDF kedua bahasa
+
+dan halaman SEO bahasa Inggris.
 
 
 
-I Made Oka Vivikananda  
+Script pembuatan CV dan SEO saat ini memerlukan Chrome,
 
-GitHub: https://github.com/MadeOka1stone
+Playwright, foto CV lokal, serta penyesuaian path sesuai
+
+lingkungan pengembangan. Deployment memerlukan konfigurasi
+
+Wrangler dan akun Cloudflare masing-masing.
+
+
+
+\## Connect with Me
+
+
+
+\- GitHub: https://github.com/MadeOka1stone
+
+\- LinkedIn: https://www.linkedin.com/in/madeoka1stone/
+
+\- Instagram: https://www.instagram.com/madeoka1stone/
+
+
+
+\## Author
+
+
+
+I Made Oka Vivikananda, S.Kom.
+
+
+
+Web Developer \& Entrepreneur — Bali, Indonesia.
 
