@@ -4,6 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "wrangler dev",
+    "cv": "node scripts/build-cv.mjs",
+    "seo": "node scripts/build-seo.mjs",
+    "predeploy": "npm run cv && npm run seo",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
