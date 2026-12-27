@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://deoka-web-portfolio.deoka-kostara.workers.dev/</loc>
-    <xhtml:link rel="alternate" hreflang="id" href="https://deoka-web-portfolio.deoka-kostara.workers.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://deoka-web-portfolio.deoka-kostara.workers.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://deoka-web-portfolio.deoka-kostara.workers.dev/"/>
+    <loc>https://madeoka1stone.com/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://madeoka1stone.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madeoka1stone.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madeoka1stone.com/"/>
   </url>
   <url>
-    <loc>https://deoka-web-portfolio.deoka-kostara.workers.dev/en/</loc>
-    <xhtml:link rel="alternate" hreflang="id" href="https://deoka-web-portfolio.deoka-kostara.workers.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://deoka-web-portfolio.deoka-kostara.workers.dev/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://deoka-web-portfolio.deoka-kostara.workers.dev/"/>
+    <loc>https://madeoka1stone.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="id" href="https://madeoka1stone.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://madeoka1stone.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://madeoka1stone.com/"/>
   </url>
 </urlset>

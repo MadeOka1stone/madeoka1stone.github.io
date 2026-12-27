@@ -10,7 +10,10 @@ node_modules/
 
 # Cloudflare local configuration
 .wrangler/
-wrangler.jsonc
+wrangler.local.jsonc
+private/
+.codex-attachments/
+outputs/
 
 # Internal and temporary files
 .openai/

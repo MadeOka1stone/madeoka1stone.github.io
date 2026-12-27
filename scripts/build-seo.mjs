@@ -1,8 +1,8 @@
-import { chromium } from 'file:///C:/Users/Deoka/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs';
+import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
 
 const dist = new URL('../dist/', import.meta.url);
-const origin = 'https://deoka-web-portfolio.deoka-kostara.workers.dev/';
+const origin = 'https://madeoka1stone.com/';
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
 try {
   const page = await browser.newPage();
@@ -17,6 +17,7 @@ try {
       ['meta[property="og:title"]', title],
       ['meta[property="og:description"]', description],
       ['meta[property="og:locale"]', 'en_US'],
+      ['meta[property="og:image:alt"]', 'Made Oka, web developer in Bali'],
       ['meta[property="og:url"]', origin + 'en/'],
       ['meta[name="twitter:title"]', title],
       ['meta[name="twitter:description"]', description]
@@ -34,6 +35,8 @@ try {
     document.querySelector('[data-language="id"]').href = '../';
     document.querySelector('[data-language="en"]').href = './';
     document.querySelector('script[src="language.js"]').remove();
+    document.querySelector('script[src="project-request.js"]').setAttribute('src', '../project-request.js');
+    document.querySelectorAll('#project-request button[type="submit"]').forEach(button => button.disabled = true);
     document.querySelectorAll('.reveal.on').forEach(element => element.classList.remove('on'));
     return '<!doctype html>\n' + document.documentElement.outerHTML;
   }, origin);
